@@ -1,0 +1,74 @@
+{
+  "name": "epsimoai",
+  "description": "Epsimo AI agent skills: LeadGenius, ContentGenius, EpsimoAgents, epsimo.org company data and ahok.io memory",
+  "owner": {
+    "name": "Epsimo AI",
+    "url": "https://epsimoai.com"
+  },
+  "plugins": [
+    {
+      "name": "leadgenius-cli",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/leadgenius-cli"
+      },
+      "description": "Manage B2B leads, enrichment, AI scoring and sales automation on LeadGenius Pro with the lgp command line."
+    },
+    {
+      "name": "leadgenius-api",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/leadgenius-api"
+      },
+      "description": "Manage LeadGenius Pro clients, leads, companies, enrichment, AI lead processing, webhooks and integrations through the LeadGenius REST API."
+    },
+    {
+      "name": "leadgenius-hubspot",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/leadgenius-hubspot"
+      },
+      "description": "Import, sync and export LeadGenius leads and companies into HubSpot with the HubSpot v3 APIs, including schema setup and primary associations."
+    },
+    {
+      "name": "leadgenius-salesforce",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/leadgenius-salesforce"
+      },
+      "description": "Export LeadGenius leads and import them into Salesforce with custom AI fields, FLS deployment, and automated scripts. Covers Connected App setup, field creation, data mapping, and verification."
+    },
+    {
+      "name": "contentgenius",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/contentgenius"
+      },
+      "description": "Create content with ContentGenius: blogs, social posts, emails, proposals, presentations, documents, ideation, brand voice, offers, publishing, video and questionnaires."
+    },
+    {
+      "name": "epsimo-agents",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/epsimo-agents"
+      },
+      "description": "Comprehensive EpsimoAgents platform SDK and CLI for managing agents, projects, threads, Virtual Database, and frontend design. Build AI apps with persistent state, streaming conversations, and React UI kit."
+    },
+    {
+      "name": "epsimo-company-data",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/epsimo-company-data"
+      },
+      "description": "Company data and lead generation with Epsimo: search the French company registry, qualify and enrich company websites, find professional emails, and scrape websites, Google results and LinkedIn with the Epsimo Apify actors."
+    },
+    {
+      "name": "ahok-memory",
+      "source": {
+        "source": "github",
+        "repo": "epsimoai/ahok-memory"
+      },
+      "description": "Long-term memory for AI agents, hosted by ahok.io. Use when: remembering user preferences, storing persistent context, recalling past conversations, personalizing responses, or creating new agent memories that persist across sessions."
+    }
+  ]
+}
