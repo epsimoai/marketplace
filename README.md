@@ -63,7 +63,7 @@ This installs into `.kiro/skills/<name>/` (with `-g`, `~/.kiro/skills/<name>/`).
 npx skills add epsimoai/<name> -a cursor
 ```
 
-This installs into `.agents/skills/<name>/` (with `-g`, `~/.cursor/skills/<name>/`). Invoke the skill with `/` in Agent chat.
+This installs into `.agents/skills/<name>/` (with `-g`, `~/.agents/skills/<name>/`). Invoke the skill with `/` in Agent chat.
 
 ### OpenAI Codex
 
