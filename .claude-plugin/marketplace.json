@@ -10,7 +10,8 @@
       "name": "leadgenius-cli",
       "source": {
         "source": "url",
-        "url": "https://github.com/epsimoai/leadgenius-cli.git"
+        "url": "https://github.com/epsimoai/leadgenius-cli.git",
+        "sha": "c20fa0bd23af75caa8cc5ef59ed7ac608a67c1a7"
       },
       "description": "Manage B2B leads, enrichment, AI scoring and sales automation on LeadGenius Pro with the lgp command line."
     },
@@ -42,7 +43,8 @@
       "name": "contentgenius",
       "source": {
         "source": "url",
-        "url": "https://github.com/epsimoai/contentgenius.git"
+        "url": "https://github.com/epsimoai/contentgenius.git",
+        "sha": "ae89c2885adb5b3837056e414694a973bd7bae89"
       },
       "description": "Create content with ContentGenius: blogs, social posts, emails, proposals, presentations, documents, ideation, brand voice, offers, publishing, video and questionnaires."
     },
@@ -50,7 +52,8 @@
       "name": "epsimo-agents",
       "source": {
         "source": "url",
-        "url": "https://github.com/epsimoai/epsimo-agents.git"
+        "url": "https://github.com/epsimoai/epsimo-agents.git",
+        "sha": "c65416d1b466106168104852f238502afa88eda4"
       },
       "description": "Comprehensive EpsimoAgents platform SDK and CLI for managing agents, projects, threads, Virtual Database, and frontend design. Build AI apps with persistent state, streaming conversations, and React UI kit."
     },
